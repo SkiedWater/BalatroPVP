@@ -1,0 +1,118 @@
+{
+  "pvp_jokers": {
+    "px": 71,
+    "py": 95,
+    "cols": 8,
+    "items": {
+      "static_hex": {
+        "x": 0,
+        "y": 0
+      },
+      "leaky_faucet": {
+        "x": 1,
+        "y": 0
+      },
+      "fog_lantern": {
+        "x": 2,
+        "y": 0
+      },
+      "pickpocket": {
+        "x": 3,
+        "y": 0
+      },
+      "lockbox": {
+        "x": 4,
+        "y": 0
+      },
+      "mirror_shard": {
+        "x": 5,
+        "y": 0
+      },
+      "second_wind": {
+        "x": 6,
+        "y": 0
+      },
+      "underdog": {
+        "x": 7,
+        "y": 0
+      },
+      "last_stand": {
+        "x": 0,
+        "y": 1
+      },
+      "scrap_collector": {
+        "x": 1,
+        "y": 1
+      },
+      "photo_finish": {
+        "x": 2,
+        "y": 1
+      },
+      "early_bird": {
+        "x": 3,
+        "y": 1
+      },
+      "pressure_cooker": {
+        "x": 4,
+        "y": 1
+      },
+      "spyglass": {
+        "x": 5,
+        "y": 1
+      },
+      "tell": {
+        "x": 6,
+        "y": 1
+      },
+      "trophy_case": {
+        "x": 7,
+        "y": 1
+      }
+    }
+  },
+  "pvp_vouchers": {
+    "px": 71,
+    "py": 95,
+    "cols": 3,
+    "items": {
+      "spare_heart": {
+        "x": 0,
+        "y": 0
+      },
+      "home_turf": {
+        "x": 1,
+        "y": 0
+      },
+      "soul_scout": {
+        "x": 2,
+        "y": 0
+      }
+    }
+  },
+  "pvp_tarots": {
+    "px": 71,
+    "py": 95,
+    "cols": 1,
+    "items": {
+      "the_tithe": {
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "pvp_ui": {
+    "px": 18,
+    "py": 18,
+    "cols": 2,
+    "items": {
+      "heart": {
+        "x": 0,
+        "y": 0
+      },
+      "heart_lost": {
+        "x": 1,
+        "y": 0
+      }
+    }
+  }
+}

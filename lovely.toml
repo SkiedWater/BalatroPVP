@@ -1,0 +1,66 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+# Pure Lovely mod: no Steamodded, no luasteam. Lua modules are registered with
+# patches.module and booted by appending boot.lua to main.lua.
+
+[[patches]]
+[patches.module]
+source = "json.lua"
+before = "main.lua"
+name = "balatro_pvp.json"
+
+[[patches]]
+[patches.module]
+source = "items.lua"
+before = "main.lua"
+name = "balatro_pvp.items"
+
+[[patches]]
+[patches.module]
+source = "hud.lua"
+before = "main.lua"
+name = "balatro_pvp.hud"
+
+[[patches]]
+[patches.module]
+source = "versus.lua"
+before = "main.lua"
+name = "balatro_pvp.versus"
+
+[[patches]]
+[patches.module]
+source = "ui.lua"
+before = "main.lua"
+name = "balatro_pvp.ui"
+
+[[patches]]
+[patches.module]
+source = "pvp.lua"
+before = "main.lua"
+name = "balatro_pvp"
+
+[[patches]]
+[patches.copy]
+target = "main.lua"
+position = "append"
+sources = ["boot.lua"]
+
+# Inside end_round(), after jokers had their chance to save the run (Mr. Bones):
+# failing a blind in a PvP match costs a heart instead of ending the run, and a PvP run
+# never "wins" at the ante-8 boss (win_ante stays 8 so the HUD reads Ante 1 / 8 like vanilla).
+[[patches]]
+[patches.pattern]
+target = "functions/state_events.lua"
+pattern = "if G.GAME.round_resets.ante == G.GAME.win_ante and G.GAME.blind:get_type() == 'Boss' then"
+position = "at"
+payload = '''
+if game_over and G.BALATRO_PVP and G.BALATRO_PVP.in_match then
+    game_over = false
+    G.BALATRO_PVP.blind_failed()
+end
+if G.GAME.round_resets.ante == G.GAME.win_ante and G.GAME.blind:get_type() == 'Boss' and not (G.BALATRO_PVP and G.BALATRO_PVP.in_match) then
+'''
+match_indent = true

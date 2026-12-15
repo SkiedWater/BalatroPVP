@@ -1,0 +1,7 @@
+# Per-player login, made by the game on first launch. Never share it.
+pvp_credentials.json
+pvp_server.txt
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
